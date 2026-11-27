@@ -25,6 +25,7 @@ jobs:
           - '8.6-full'
           - '8.6-debug'
           - '8.6-full-nginx'
+          - '8.3-fpm-dev'
         arch:
           - amd64
           - arm64
@@ -151,6 +152,7 @@ jobs:
             '8.6-full'
             '8.6-debug'
             '8.6-full-nginx'
+            '8.3-fpm-dev'
             )
 
             for version in "${versions[@]}"; do
